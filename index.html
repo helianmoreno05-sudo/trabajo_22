@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- pantalla de inicio -->
+    <div id="inicio" class="tarjeta">
+        <h1>Quiz de Programacion Web</h1>
+        <p>Son 8 preguntas de HTML, CSS y JavaScript.</p>
+        <p>Tienes 1 minuto por pregunta. Si no respondes, pasa a la siguiente y pierdes 1 punto.</p>
+        <button id="btnEmpezar" class="btn-negro">Empezar</button>
+    </div>
+
+    <!-- pantalla de preguntas -->
+    <div id="quiz" class="tarjeta oculto">
+        <div class="arriba">
+            <span id="numero">Pregunta 1 de 8</span>
+            <span id="reloj">60s</span>
+        </div>
+        <h2 id="pregunta"></h2>
+        <div id="respuestas"></div>
+        <p id="mensaje"></p>
+        <button id="btnSiguiente" class="btn-negro oculto">Siguiente</button>
+    </div>
+
+    <!-- pantalla final -->
+    <div id="final" class="tarjeta oculto">
+        <h1>Resultado</h1>
+        <p id="puntaje" class="puntaje"></p>
+        <ul id="listaResultados"></ul>
+        <button id="btnOtraVez" class="btn-negro">Jugar otra vez</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
